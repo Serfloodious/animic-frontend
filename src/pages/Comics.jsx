@@ -167,32 +167,29 @@ const Comics = () => {
         <h3 className="text-sm font-bold text-gray-700 mb-3 border-b pb-2">ตัวกรอง</h3>
         <div className="flex flex-wrap gap-4">
           <div>
-            <label className="text-sm font-semibold text-gray-600 mr-2">สถานะ:</label>
-            <div>
-              <label className="block text-xs font-bold text-gray-600 mb-2">เลือกสถานะรายการ (เลือกคละได้):</label>
-              <div className="flex flex-wrap gap-2">
-                {comicStatusOptions.map((status) => {
-                  const isActive = filterStatus.includes(status);
-                  return (
-                    <button
-                      key={status}
-                      type="button"
-                      onClick={() => handleStatusToggle(status, setFilterStatus, setPage)}
-                      className={`px-3 py-1.5 text-xs font-semibold rounded-md transition-all duration-200 ${
-                        isActive
-                          ? 'bg-blue-600 text-white shadow-sm border border-blue-600 ring-2 ring-blue-100'
-                          : 'bg-gray-50 text-gray-600 border border-gray-200 hover:bg-gray-100'
-                      }`}
-                    >
-                      {statusTranslations[status] || status} {isActive && '✓'}
-                    </button>
-                  );
-                })}
-              </div>
-              {filterStatus.length === 0 && (
-                <p className="text-xs text-gray-400 mt-1.5 italic">* กำลังแสดงผลทุกสถานะรวมกัน</p>
-              )}
+            <label className="text-sm font-semibold text-gray-600 mr-2">สถานะ (เลือกคละได้):</label>
+            <div className="flex flex-wrap gap-2">
+              {comicStatusOptions.map((status) => {
+                const isActive = filterStatus.includes(status);
+                return (
+                  <button
+                    key={status}
+                    type="button"
+                    onClick={() => handleStatusToggle(status, setFilterStatus, setPage)}
+                    className={`px-3 py-1.5 text-xs font-semibold rounded-md transition-all duration-200 ${
+                      isActive
+                        ? 'bg-blue-600 text-white shadow-sm border border-blue-600 ring-2 ring-blue-100'
+                        : 'bg-gray-50 text-gray-600 border border-gray-200 hover:bg-gray-100'
+                    }`}
+                  >
+                    {statusTranslations[status] || status} {isActive && '✓'}
+                  </button>
+                );
+              })}
             </div>
+            {filterStatus.length === 0 && (
+              <p className="text-xs text-gray-400 mt-1.5 italic">* กำลังแสดงผลทุกสถานะรวมกัน</p>
+            )}
           </div>
 
           <div>

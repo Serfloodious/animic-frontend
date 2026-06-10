@@ -6,7 +6,8 @@ export const dayOptions = [
   { value: 'Friday', label: 'ศุกร์' },
   { value: 'Saturday', label: 'เสาร์' },
   { value: 'Sunday', label: 'อาทิตย์ ' },
-  { value: 'Others', label: 'อื่น ๆ' }
+  { value: 'Others', label: 'อื่น ๆ' },
+  { value: 'None', label: 'ไม่มี' }
 ];
 
 export const dayTranslations = {
@@ -17,7 +18,8 @@ export const dayTranslations = {
   'Friday': 'ศุกร์',
   'Saturday': 'เสาร์',
   'Sunday': 'อาทิตย์',
-  'Other': 'อื่น ๆ'
+  'Others': 'อื่น ๆ',
+  'None': 'ไม่มี'
 };
 
 export const daysOfWeek = [
