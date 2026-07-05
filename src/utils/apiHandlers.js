@@ -66,7 +66,7 @@ export const handleEditSubmit = async ({
 
     await API.put(`/${type}/${id}`, { ...formData, releaseDays: finalReleaseDays });
     toast.success('บันทึกการแก้ไขสำเร็จ!');
-    navigate(`/${type}/${id}`);
+    navigate(`/${type}`);
   } catch (err) {
     toast.error('แก้ไขข้อมูลไม่สำเร็จ กรุณาลองใหม่');
   }

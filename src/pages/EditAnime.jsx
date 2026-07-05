@@ -199,7 +199,7 @@ const EditAnime = () => {
 
         <div className="flex gap-4 pt-4 border-t">
           <button type="submit" className="flex-1 bg-purple-500 text-white font-bold py-2 px-4 rounded hover:bg-purple-600">บันทึก</button>
-          <button type="button" onClick={() => navigate(-1)} className="flex-1 bg-gray-300 text-gray-800 font-bold py-2 px-4 rounded hover:bg-gray-400">ยกเลิก</button>
+          <button type="button" onClick={() => navigate(-2)} className="flex-1 bg-gray-300 text-gray-800 font-bold py-2 px-4 rounded hover:bg-gray-400">ยกเลิก</button>
         </div>
       </form>
     </div>
