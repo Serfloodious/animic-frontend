@@ -230,8 +230,8 @@ const Comics = () => {
                 onChange={(e) => handleUpdateSort(index, 'direction', e.target.value, sortRules, setSortRules, setPage)}
                 className="border rounded px-2 py-1 text-sm outline-none focus:border-blue-500"
               >
-                <option value="asc">น้อยไปมาก / เก่าไปใหม่ / A-Z / จันทร์-อาทิตย์-อื่น ๆ</option>
-                <option value="desc">มากไปน้อย / ใหม่ไปเก่า / Z-A / อื่น ๆ-อาทิตย์-จันทร์</option>
+                <option value="asc">น้อยไปมาก / เก่าไปใหม่ / A-Z / จันทร์-อาทิตย์-อื่นๆ-ไม่มี</option>
+                <option value="desc">มากไปน้อย / ใหม่ไปเก่า / Z-A / ไม่มี-อื่นๆ-อาทิตย์-จันทร์</option>
               </select>
 
               {sortRules.length > 1 && (
