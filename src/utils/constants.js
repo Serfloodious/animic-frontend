@@ -32,13 +32,29 @@ export const daysOfWeek = [
   'Sunday'
 ];
 
-export const comicStatusOptions = ['Reading', 'Want to Read', 'Completed', 'Stalled', 'Dropped'];
+export const comicStatusOptions = [
+  'Reading_UpToDate', 
+  'Reading_Behind',
+  'Want to Read', 
+  'Completed', 
+  'Stalled', 
+  'Dropped'
+];
 
-export const animeStatusOptions = ['Watching', 'Want to Watch', 'Completed', 'Stalled', 'Dropped'];
+export const animeStatusOptions = [
+  'Watching_UpToDate', 
+  'Watching_Behind',
+  'Want to Watch', 
+  'Completed', 
+  'Stalled', 
+  'Dropped'
+];
 
 export const statusTranslations = {
-  'Reading': 'กำลังอ่าน',
-  'Watching': 'กำลังดู',
+  'Reading_UpToDate': 'อ่านถึงตอนล่าสุดแล้ว',
+  'Reading_Behind': 'ยังอ่านไม่ถึงตอนล่าสุด',
+  'Watching_UpToDate': 'ดูถึงตอนล่าสุดแล้ว',
+  'Watching_Behind': 'ยังดูไม่ถึงตอนล่าสุด',
   'Want to Read': 'อยากอ่าน',
   'Want to Watch': 'อยากดู',
   'Completed': 'จบบริบูรณ์',
